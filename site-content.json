@@ -52,7 +52,7 @@
   "birthdays": [
     {
       "name": "Tyrone- Head of Security",
-      "date": "10-22",
+      "date": "10/22",
       "note": "Libra...Party Hard like it's 1998, Happy Birthday!"
     }
   ],
@@ -94,15 +94,12 @@
       "text": "NO WEAPONS ALLOWED."
     }
   ],
-  
   "gallery": [
     {
-      "image": "/images/Front Entrance.jpg",
-      "alt": "Kozee Lounge front entrance"
+      "/images/Front Entrance.jpg"
     },
     {
-      "image": "/images/Kozee Front Looking Rear.jpg",
-      "alt": "Inside Kozee Lounge, looking toward the rear"
+     "/images/Kozee Front Looking Rear.jpg"
     },
     {
       "image": "/images/line dancing.jpg",
@@ -160,4 +157,4 @@
       "image": "/images/Snapchat-96878945~2.jpg"
     }
   ]
-}  
+}
