@@ -1,10 +1,11 @@
-"specials": {
-  "description": "🔥 $2 Fireball Shots\n🥃 $2 1800 Blanco Shots\n🍺 $2 Bud Select Bottles",
-  "happy_hour": "✨ KOZEE HAPPY HOUR ✨",
-  "schedule": "Monday - Saturday • 6 PM - 9 PM",
-  "sunday": "🌴 ALL DAY SUNDAY 🌴"
-},
-"announcements": [
+{
+  "specials": {
+      "description": "🔥 $2 Fireball Shots\n🥃 $2 1800 Blanco Shots\n🍺 $2 Bud Select Bottles",
+      "happy_hour": "✨ KOZEE HAPPY HOUR ✨",
+      "schedule": "Monday - Saturday • 6 PM - 9 PM",
+      "sunday": "🌴 ALL DAY SUNDAY 🌴"
+  },
+  "announcements": [
   {
     "title": "💜 Celebration of Life for Emily Lytle",
     "details": "Saturday 12:00 PM - 4:00 PM at V.F.W. Post, 90th & Military Ave. Friends and family are welcome to gather and celebrate Emily's life."
