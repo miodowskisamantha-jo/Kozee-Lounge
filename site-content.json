@@ -1,9 +1,8 @@
 {
-  "specials": {
-    "description": "$2.00 Fireball Shots\n$2.00 1800 Blanco Shots\n$2.00 BudSelect bottle a beer\n$2.00 Jello Shots\n$3.00 Bubblegum Shot\n",
-    "happy_hour": "Happy Hour",
+  "specials": {"description": "🔥 $2 Fireball Shots\n🥃 $2 1800 Blanco Shots\n🍺 $2 Bud Select Bottles"
+  "happy_hour": "✨ KOZEE HAPPY HOUR ✨"
     "schedule": "Monday - Saturday • 6 PM - 9 PM",
-    "sunday": "All Day Sunday"
+  "sunday": "🌴 ALL DAY SUNDAY 🌴"
   },
 "announcements": [
   {
