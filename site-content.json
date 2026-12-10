@@ -5,39 +5,52 @@
     "schedule": "Monday - Saturday • 6 PM - 9 PM",
     "sunday": "All Day Sunday"
   },
-  "announcements": [
-    {
-      "title": "🏈 Husker Football Saturdays",
-      "details": "Join us for every Husker game with fellow fans, cold drinks, and great company. Mama Pizza at Half-Time and complimentary Husker TouchDown Jello Shots."
-    },
+"announcements": [
+  {
+    "title": "💜 Celebration of Life for Emily Lytle",
+    "details": "Saturday 12:00 PM - 4:00 PM at V.F.W. Post, 90th & Military Ave. Friends and family are welcome to gather and celebrate Emily's life."
+  }
+],
     {}
   ],
-  "events": [
-    {
-      "title": "🎤 Karaoke Thursday Nights",
-      "details": "9:30 PM - 2:00 AM"
-    },
-    {
-      "title": "🎤 Karaoke Friday Nights",
-      "details": "9:30 PM - 2:00 AM"
-    },
-    {
-      "title": "🤠 Learn Line Dance",
-      "details": "Fridays 6:30p-8:30p"
-    },
-    {
-      "title": "🏈 Husker Football Saturdays",
-      "details": "11/14/2026 11:30 am Kick off, Mama's Pizza @ Half-Time, Husker Touch-Down Jello Shots!"
-    },
-    {
-      "title": "🎧 DJ Sundays",
-      "details": "Every Sunday Night"
-    },
-    {
-      "title": "🍻 Happy Hour",
-      "details": "Monday - Saturday, 6 PM - 9 PM; All Day Sunday"
-    }
-  ],
+"events": [
+  {
+    "title": "🍹 Monday Mixologist Night",
+    "details": "Mixologist Yaya serving drinks while DJ Nickeloden at Nite keeps it Kozee and laid back."
+  },
+  {
+    "title": "🧠 Trivia Tuesday",
+    "details": "2:00 PM - 5:00 PM"
+  },
+  {
+    "title": "🎲 Wednesday Hump Day Aggravation",
+    "details": "3:00 PM - 6:00 PM • $1 Buy-In Per Game • Winner Takes All"
+  },
+  {
+    "title": "🎤 Karaoke Thursday Nights",
+    "details": "Hosted by DJ Jim Morrison • 9:30 PM - 1:45 AM"
+  },
+  {
+    "title": "🤠 Line Dance Fridays",
+    "details": "6:30 PM - 8:30 PM"
+  },
+  {
+    "title": "🎤 Karaoke Friday Nights",
+    "details": "Hosted by DJ Jim Morrison • 9:30 PM - 1:45 AM"
+  },
+  {
+    "title": "🍻 Happy Hour",
+    "details": "Monday - Saturday • 6:00 PM - 9:00 PM"
+  },
+  {
+    "title": "🎱 Sunday BCA Pool Tournament",
+    "details": "$10 Buy-In • Practice Starts 12:30 PM • Tournament Begins 2:30 PM"
+  },
+  {
+    "title": "🍻 Sunday Happy Hour",
+    "details": "All Day Sunday"
+  }
+],
   "birthdays": [
     {
       "name": "Tyrone- Head of Security",
