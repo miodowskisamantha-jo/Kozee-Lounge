@@ -94,13 +94,7 @@
       "text": "NO WEAPONS ALLOWED."
     }
   ],
-  "gallery": [
-    {
-      "/images/Front Entrance.jpg"
-    },
-    {
-     "/images/Kozee Front Looking Rear.jpg"
-    },
+  "gallery": 
     {
       "image": "/images/line dancing.jpg",
       "alt": "Line dancing at Kozee Lounge"
